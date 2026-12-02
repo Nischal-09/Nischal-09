@@ -9,7 +9,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Nischal-09?tab=followers"><img src="https://img.shields.io/github/followers/Nischal-09?style=for-the-badge&logo=github&color=00ff9c&labelColor=0d1117" alt="followers" /></a>
   <a href="https://github.com/Nischal-09?tab=repositories"><img src="https://img.shields.io/badge/Focus-Cyber%20Security-00ff9c?style=for-the-badge&logo=hackthebox&logoColor=00ff9c&labelColor=0d1117" alt="focus" /></a>
   <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-00b8ff?style=for-the-badge&labelColor=0d1117" alt="status" />
 </p>
