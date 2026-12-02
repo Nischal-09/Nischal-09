@@ -1,9 +1,24 @@
-<h1 align="center">Hi 👋, I'm Nischal Anand</h1>
-<h3 align="center">Cyber Security Student 🔐</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00ff9c&height=230&section=header&text=Nischal%20Anand&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Cyber%20Security%20Student&descSize=22&descAlignY=60&animation=fadeIn" alt="header banner" />
+</p>
 
 <p align="center">
-  Building security tools, studying attacks, and learning how to defend against them.
+  <a href="https://github.com/Nischal-09">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=720&lines=Building+security+tools;Studying+attacks%2C+learning+to+defend;OWASP+Top+10+%7C+SIEM+%7C+Pentesting;Python+%7C+FastAPI+%7C+Docker" alt="typing animation" />
+  </a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/Nischal-09?tab=followers"><img src="https://img.shields.io/github/followers/Nischal-09?style=for-the-badge&logo=github&color=00ff9c&labelColor=0d1117" alt="followers" /></a>
+  <a href="https://github.com/Nischal-09?tab=repositories"><img src="https://img.shields.io/badge/Focus-Cyber%20Security-00ff9c?style=for-the-badge&logo=hackthebox&logoColor=00ff9c&labelColor=0d1117" alt="focus" /></a>
+  <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-00b8ff?style=for-the-badge&labelColor=0d1117" alt="status" />
+</p>
+
+## 🎯 What I Work On
+
+| 🔍 Offensive Security | 🛡️ Defensive Security | 🤖 AI & Detection | 🖥️ Infrastructure |
+|:---:|:---:|:---:|:---:|
+| Web vuln scanning<br>Session hijacking simulation<br>Penetration testing | SIEM & log pipelines<br>OWASP Top 10<br>CVE enrichment | ML intrusion detection<br>Packet analysis<br>Threat detection | Linux home lab<br>Docker & Compose<br>Monitoring & recovery |
 
 ---
 
@@ -82,3 +97,5 @@ Converted an old laptop into a Linux-based home server running five containerise
 ---
 
 <p align="center"><i>Thanks for stopping by! ⭐</i></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
